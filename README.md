@@ -2,7 +2,7 @@
 
 An end-to-end Natural Language Processing (NLP) pipeline and interactive web application built with **Python**, **Scikit-Learn (`TfidfVectorizer` + `LogisticRegression`)**, and **Streamlit** to classify customer sentiment and extract key satisfaction drivers in real time.
 
-🚀 **Live Demo:** [Try the Interactive NLP Analyzer Here](TU_ENLACE_DE_STREAMLIT)
+🚀 **Live Demo:** [Try the Interactive NLP Analyzer Here](https://oscar-nlp-analyzer.streamlit.app/)
 
 ## Pipeline Architecture
 ```mermaid
